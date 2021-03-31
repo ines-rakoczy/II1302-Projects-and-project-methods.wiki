@@ -1,11 +1,13 @@
 # Krav
 Här beskrivs systemkraven.
-En mer noggrann beskrivning finns i ett Krav-dokumentet, se länk.
-För dokumentation av krav används s k "Use Cases" (användningsfall) som är en del av UML-standard.
-### Användningsfallsmodell (funktionella krav)
-lägg in bild
+En mer noggrann beskrivning finns i ett Krav-dokumentet, [se länk](https://docs.google.com/document/d/1tgigzFMkTM16dA2CJCVIqBvLi_OF1y56wFSrEyNDVqs/edit)
 
+För dokumentation av krav används s k "Use Cases" (användningsfall) som är en del av UML-standard. ## (Lägg in USM)
+
+### Syfte
+Syftet är att underlätta informationshantering och affärstransaktioner för Soundgood musikskolföretag genom att utveckla en applikation som hanterar alla skolans uppgifter, uthyrning och alla dess transaktioner.
 
 ### Icke-funktionella krav
+Skapa en konceptuell, logisk och fysisk model för Soundgood music school. 
 
 ### Beskrivning av användningsfall
