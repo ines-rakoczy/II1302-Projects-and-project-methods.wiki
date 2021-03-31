@@ -8,4 +8,4 @@ Testning av kod och system kommer att ske på följande sätt:
 3. Ett "TestCase" skapas utifrån den valda "UseCase" 
 4. Alla tester som är relevanta för den valda "TestCase" skapas. 
 
-![](https://ibb.co/6rqjRsr)          ![](https://ibb.co/sy6tLQ2)           ![](https://ibb.co/jJxkhJW)
+![](https://github.com/Modersohn16/II1302-Projects-and-project-methods/blob/master/wiki-files/UseCase.png)   ![](https://github.com/Modersohn16/II1302-Projects-and-project-methods/blob/master/wiki-files/TestCase.png) ![](https://github.com/Modersohn16/II1302-Projects-and-project-methods/blob/master/wiki-files/Test.png)
