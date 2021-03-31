@@ -2,9 +2,8 @@
 Här beskrivs systemkraven.
 En mer noggrann beskrivning finns i ett Krav-dokumentet, [se länk](https://docs.google.com/document/d/1tgigzFMkTM16dA2CJCVIqBvLi_OF1y56wFSrEyNDVqs/edit)
 
-För dokumentation av krav används s k "Use Cases" (användningsfall) som är en del av UML-standard. [se länk]
-(https://lucid.app/lucidchart/8ad86de4-6898-4ea4-ba3c-bd7a675c190d/edit?page=0_0#)
-![ucm](https://lucid.app/lucidchart/8ad86de4-6898-4ea4-ba3c-bd7a675c190d/edit?page=0_0#)
+För dokumentation av krav används s k "Use Cases" (användningsfall) som är en del av UML-standard. [se länk](https://lucid.app/lucidchart/8ad86de4-6898-4ea4-ba3c-bd7a675c190d/edit?page=0_0#)
+![User Case Model](https://github.com/Modersohn16/II1302-Projects-and-project-methods/blob/master/wiki-files/UseCaseModel.PNG)
 
 
 
