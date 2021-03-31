@@ -7,9 +7,7 @@ För dokumentation av krav används s k "Use Cases" (användningsfall) som är e
 ### Syfte
 Syftet är att underlätta informationshantering och affärstransaktioner för Soundgood musikskolföretag genom att utveckla en applikation som hanterar alla skolans uppgifter, uthyrning och alla dess transaktioner.
 
-### Icke-funktionella krav
+### Kundskrav
 - Skapa en konceptuell, logisk och fysisk model för Soundgood music school. 
 - Skapa en databas för hela skolan i tredje normalformen (3NF) som använder OLAP (Online Analytical Processing). 
-- 
-
-### Beskrivning av användningsfall
+- Utveckla en websida med funktionalitet att sköta Soundgood music schools uthyrning av instrument online. 
